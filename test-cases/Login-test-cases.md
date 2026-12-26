@@ -11,7 +11,7 @@ Open the login page.
 Enter a registered email address
 Enter the correct password
 Click the login button
-Expected result: User should log in the successfully and be redirected to the appropriate page.
+Expected result: User should log in successfully and be redirected to the approriate page.
 
 TC_LOGIN_002- Login with invalid password
 Test data : valid email and incorrect password
@@ -19,7 +19,7 @@ Steps: Ooen the login page.
 Enter a registered email address
 Enter an incorrect password
 Click the login button
-Expedted Result: Login should fail and an appropriate error message should appear
+Expedted Result: Login should fail, an appropriate message should appear, and the user should remain on the login page without being redirected to the dashboard
 
 TC_LOGIN_003- Login with unregistered email
 Test Data: Unregistered email and any password
@@ -28,7 +28,7 @@ Open the login page.
 Enter an unregistered email.
 Enter a password
 Click the login button
-Expected Result: Login should fail with an appropriate error message
+Expected Result: Login should fail an appropriate error message should appear, and the user should not be logged in.
 
 TC_LOGIN_004- Login with empty fields
 Test Data: Email and password left blank.
@@ -36,7 +36,7 @@ Steps:
 Open the login page.
 Leave both field empty
 CLick the login button
-Expected Result: Required-field validation message should appear
+Expected Result: Required-field validation message should appear for both email and password fields, and login should not proceed.
 
 TC_LOGIN_005 -Login with empty password
 Test Data: Valid email and blank password
@@ -45,4 +45,4 @@ Open the login page.
 Enter a registered email
 Leave the password field empty
 Click the login button.
-Expected Result: Password validation message should appear and login should fail
+Expected Result: A required-field validation message should appear for the password field, and the user should remain on the login page.
